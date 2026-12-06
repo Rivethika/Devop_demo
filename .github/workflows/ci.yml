@@ -2,14 +2,14 @@
 name:HTML Website CI
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
   pull_request:
-    branches: [ main ]
+    branches: [ master ]
 
     jobs:
     check-html:
         runs-on: ubuntu-latest
-        
+
         steps:
         - name: Checkout respository
           uses: actions/checkout@v3
